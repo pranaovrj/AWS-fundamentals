@@ -47,6 +47,14 @@ There are **3 main types of IAM identities:**
 - By default, a newly created IAM user has no permissions.
 - IAM users are global entities, not restricted to a specific AWS Region.
 
+  ### 2. IAM Groups
+
+- An IAM group is a collection of IAM users used to manage permissions collectively.
+- IAM policies can be attached to groups, and all members inherit those permissions.
+- A user can belong to multiple groups.
+- Groups cannot contain other groups.
+- IAM groups do not have security credentials and cannot directly access AWS resources.
+
 1. **IAM Users**
 2. **IAM Groups**
 3. **IAM Roles**
