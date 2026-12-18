@@ -25,10 +25,12 @@ It controls **who can access AWS resources and what actions they are allowed to 
       - Supports identity federation.
       - Integrates with CloudTrail for auditing and tracking user activities.
 
-## What is an Identity in AWS IAM?
+## What are IAM Identities?
 
-An **identity in AWS IAM** represents a user or role that can access AWS resources based on assigned permissions.
+**IAM identities** are the entities that AWS uses to identify and authenticate users or applications that need access to AWS resources.
 
-When an AWS account is created, it has a **root user** with full access to all AWS services and resources.
+There are **3 main types of IAM identities:**
 
-Using IAM, we can create additional identities for **administrators, developers, and analysts** and grant them only the permissions required to perform their tasks.
+1. **IAM Users**
+2. **IAM Groups**
+3. **IAM Roles**
