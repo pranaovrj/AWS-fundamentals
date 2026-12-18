@@ -25,6 +25,14 @@ It controls **who can access AWS resources and what actions they are allowed to 
       - Supports identity federation.
       - Integrates with CloudTrail for auditing and tracking user activities.
 
+  ### How IAM Works
+
+**AWS Identity and Access Management (IAM)** works based on the following three parameters:
+
+- **Identification:** Identifies the user, application, or resource requesting access.
+- **Authentication:** Verifies the identity of the user or application requesting access to AWS resources.
+- **Authorization:** Determines which AWS resources users can access and what actions they are allowed to perform.
+
 ## What are IAM Identities?
 
 **IAM identities** are the entities that AWS uses to identify and authenticate users or applications that need access to AWS resources.
