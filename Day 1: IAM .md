@@ -39,6 +39,10 @@ It controls **who can access AWS resources and what actions they are allowed to 
 
 There are **3 main types of IAM identities:**
 
+1. **IAM Users**
+2. **IAM Groups**
+3. **IAM Roles**
+
 ### 1. IAM User
 
 - Represents an individual person or application that needs access to AWS resources.
@@ -55,6 +59,26 @@ There are **3 main types of IAM identities:**
 - Groups cannot contain other groups.
 - IAM groups do not have security credentials and cannot directly access AWS resources.
 
-1. **IAM Users**
-2. **IAM Groups**
-3. **IAM Roles**
+### 3. IAM Role
+
+- An IAM role is an identity that provides temporary security credentials to users, applications, or AWS services.
+- IAM roles do not have permanent credentials like IAM users.
+- IAM users or federated users can assume roles to obtain temporary permissions for specific tasks.
+- **AWS Service Role:** Allows an AWS service to access other AWS resources on your behalf.
+- **EC2 Instance Role:** Allows applications running on EC2 instances to securely access other AWS services without storing access keys.
+- **Service-Linked Role:** A predefined IAM role directly linked to an AWS service, containing the permissions required by that service.
+- **Instance Profile:** A container used to pass an IAM role to an EC2 instance.
+
+## IAM Users vs IAM Roles – Best Practices
+
+- **IAM Roles are preferred:** They provide temporary security credentials instead of long-term credentials.
+- **AWS Services:** Use IAM roles for EC2, Lambda, ECS and other AWS services.
+- **CI/CD Pipelines:** Use IAM roles with OIDC for secure authentication.
+- **Cross-Account Access:** Use IAM roles to securely access resources across AWS accounts.
+- **Human Access:** Prefer IAM Identity Center or identity federation.
+- **IAM Users:** Use only when applications or tools cannot support roles or federation.
+- **Security Best Practice:** Follow the Principle of Least Privilege and avoid long-term access keys whenever possible.
+
+**Why are IAM Roles preferred over IAM Users?**
+
+IAM Roles provide temporary, automatically rotating credentials, whereas IAM Users typically use long-term credentials such as passwords and access keys. Therefore, IAM Roles reduce the risk of credential exposure and improve security.
