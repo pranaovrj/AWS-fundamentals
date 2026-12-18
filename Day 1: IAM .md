@@ -39,6 +39,14 @@ It controls **who can access AWS resources and what actions they are allowed to 
 
 There are **3 main types of IAM identities:**
 
+### 1. IAM User
+
+- Represents an individual person or application that needs access to AWS resources.
+- Each IAM user has unique login credentials (username and password) and can have access keys for programmatic access.
+- IAM users belong to an AWS account and are not separate AWS accounts.
+- By default, a newly created IAM user has no permissions.
+- IAM users are global entities, not restricted to a specific AWS Region.
+
 1. **IAM Users**
 2. **IAM Groups**
 3. **IAM Roles**
