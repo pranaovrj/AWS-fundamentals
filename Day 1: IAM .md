@@ -103,3 +103,31 @@ An **IAM Policy** is a JSON document that defines permissions, specifying what a
 **What is an IAM Policy?**
 
 An IAM Policy is a JSON document that defines what actions an identity can perform on which AWS resources.
+
+## Types of IAM Policies
+
+### 1. Managed Policies
+
+- **AWS Managed Policies:** Predefined policies created and maintained by AWS. They can be attached to multiple users, groups, and roles.
+- **Customer-Managed Policies:** Custom policies created and managed by customers to meet specific permission requirements. They are reusable across users, groups, and roles.
+
+### 2. Inline Policies
+
+- Policies directly embedded into a single IAM user, group, or role.
+- They have a one-to-one relationship and cannot be reused independently.
+
+### 3. Resource-Based Policies
+
+- Policies attached directly to AWS resources, such as S3 buckets, Lambda functions, and SNS topics.
+- Define which principals can access the resource and what actions they can perform.
+
+### 4. Permission Boundaries
+
+- Set the maximum permissions an IAM user or role can receive.
+- They do not grant permissions; they only limit the permissions that can be granted.
+
+### 5. Service Control Policies (SCPs)
+
+- Policies used in AWS Organizations to define the maximum available permissions for member accounts.
+- Help enforce security and governance across multiple AWS accounts.
+- SCPs do not grant permissions; IAM policies must also allow the requested actions.
