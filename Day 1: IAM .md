@@ -79,6 +79,27 @@ There are **3 main types of IAM identities:**
 - **IAM Users:** Use only when applications or tools cannot support roles or federation.
 - **Security Best Practice:** Follow the Principle of Least Privilege and avoid long-term access keys whenever possible.
 
-**Why are IAM Roles preferred over IAM Users?**
+  **Why are IAM Roles preferred over IAM Users?**
 
 IAM Roles provide temporary, automatically rotating credentials, whereas IAM Users typically use long-term credentials such as passwords and access keys. Therefore, IAM Roles reduce the risk of credential exposure and improve security.
+
+## IAM Policies
+
+An **IAM Policy** is a JSON document that defines permissions, specifying what actions are allowed or denied on AWS resources.
+
+### Types of IAM Policies
+
+1. **AWS Managed Policies:**
+   - Predefined policies created and maintained by AWS.
+   - Can be attached to multiple IAM users, groups, and roles.
+
+2. **Customer-Managed Policies:**
+   - Custom policies created and managed by AWS customers.
+   - Allow administrators to define permissions based on specific requirements.
+   - Can be reused across multiple IAM users, groups, and roles.
+
+### Interview Tip
+
+**What is an IAM Policy?**
+
+An IAM Policy is a JSON document that defines what actions an identity can perform on which AWS resources.
