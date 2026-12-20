@@ -131,3 +131,27 @@ An IAM Policy is a JSON document that defines what actions an identity can perfo
 - Policies used in AWS Organizations to define the maximum available permissions for member accounts.
 - Help enforce security and governance across multiple AWS accounts.
 - SCPs do not grant permissions; IAM policies must also allow the requested actions.
+
+## Elements of IAM Policies
+
+- **Version:** Specifies the version of the IAM policy language.
+- **Statement:** Contains one or more permission statements.
+- **Effect:** Specifies whether the permission is `Allow` or `Deny`.
+- **Action:** Defines the AWS actions that are allowed or denied.
+- **Resource:** Specifies the AWS resources to which the permissions apply.
+- **Principal:** Specifies who is allowed or denied access to a resource (mainly used in resource-based policies).
+  
+## Example : Allow an IAM user or role to read objects from a specific S3 bucket.
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject"
+      ],
+      "Resource": "arn:aws:s3:::my-company-bucket/*"
+    }
+  ]
+}
+
