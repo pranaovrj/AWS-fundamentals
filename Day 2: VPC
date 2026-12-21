@@ -1,0 +1,15 @@
+## Amazon VPC (Virtual Private Cloud)
+
+**Definition:**
+
+Amazon VPC is a service that allows you to create and manage an isolated virtual network within AWS to launch and manage AWS resources securely.
+
+**Key Points:**
+- Provides a logically isolated virtual network in AWS.
+- Allows you to define IP address ranges, subnets, route tables, and network gateways.
+- Supports deploying resources such as EC2 and RDS.
+- Provides control over network traffic and security.
+
+**Example:**
+
+Create a VPC with public and private subnets to host an EC2 web server and an RDS database securely.
