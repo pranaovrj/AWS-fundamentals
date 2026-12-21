@@ -61,3 +61,37 @@ A VPC can span multiple **Availability Zones (AZs)** within an AWS Region.
 - Has separate inbound and outbound rules.
 - Supports both **ALLOW and DENY** rules.
 - Rules are evaluated in ascending numerical order (e.g., 10, 20, 30).
+
+## Security Group vs NACL
+
+| Feature | Security Group | NACL |
+|---|---|---|
+| Level | Instance level | Subnet level |
+| Rules | Allow rules only | Allow and Deny rules |
+| Type | Stateful | Stateless |
+| Rule Evaluation | All rules are evaluated | Rules evaluated in numerical order (lowest first) |
+| Association | Must be associated with an instance/ENI | Automatically applies to associated subnets |
+| Response Traffic | Automatically allowed | Must be explicitly allowed |
+
+**Key Point:**
+- **Security Group:** If inbound traffic is allowed, response traffic is automatically allowed.
+- **NACL:** Both inbound and outbound traffic must be explicitly allowed.
+
+---
+
+## Elastic Network Interface (ENI)
+
+- An ENI is a **virtual network interface (NIC)** that connects an EC2 instance to a VPC network.
+- Every EC2 instance has a **primary network interface (eth0)**.
+- The primary network interface **cannot be detached** from the instance.
+- Additional network interfaces can be attached or detached.
+
+---
+
+## NAT Gateway
+
+- A NAT Gateway allows instances in a **private subnet to access the internet outbound**.
+- It is deployed in a **public subnet**.
+- Uses an **Elastic IP (EIP)** as its public IP address.
+- Private subnet route table must have a route to the NAT Gateway for internet access.
+- Prevents external internet connections from directly initiating connections to private instances.
