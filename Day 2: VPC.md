@@ -13,3 +13,11 @@ Amazon VPC is a service that allows you to create and manage an isolated virtual
 **Example:**
 
 Create a VPC with public and private subnets to host an EC2 web server and an RDS database securely.
+
+### Why Use Amazon VPC?
+
+- **Quick Deployment:** Create a virtual network environment within minutes.
+- **Cost-Effective:** Avoid the expense of maintaining physical data center infrastructure.
+- **Pay-as-you-go:** Pay only for the AWS resources you use.
+- **Secure and Scalable:** Provides a secure, scalable, and reliable network environment.
+- **Multiple VPCs:** Create separate VPCs for testing, production, and different customer environments.
