@@ -21,3 +21,10 @@ Create a VPC with public and private subnets to host an EC2 web server and an RD
 - **Pay-as-you-go:** Pay only for the AWS resources you use.
 - **Secure and Scalable:** Provides a secure, scalable, and reliable network environment.
 - **Multiple VPCs:** Create separate VPCs for testing, production, and different customer environments.
+
+  ### IP Addressing in Amazon VPC
+
+- **CIDR Block:** Specify an IPv4 address range when creating a VPC (e.g., `10.0.0.0/16`).
+- **IP Range:** VPC IPv4 CIDR block size can range from `/16` (65,536 addresses) to `/28` (16 addresses).
+- **Private IP Addresses:** Use private IP ranges defined in **RFC 1918**.
+- **No Overlapping IPs:** VPC CIDR blocks should not overlap with connected networks to avoid IP conflicts.
