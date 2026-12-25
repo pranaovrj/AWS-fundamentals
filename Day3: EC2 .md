@@ -24,6 +24,51 @@ Amazon EC2 (Elastic Compute Cloud) is an AWS service that provides scalable, on-
 10. **Monitoring:** Monitor instance performance using Amazon CloudWatch.
 
 
+# AWS EC2 Pricing
+
+Amazon EC2 provides different pricing options based on workload requirements, flexibility, and duration.
+
+## 1. On-Demand Instances
+
+- Pay for compute capacity based on usage.
+- No long-term commitment or upfront payment.
+- Suitable for unpredictable workloads, testing, and short-term applications.
+- Generally more expensive than other purchasing options.
+
+## 2. Spot Instances
+
+- Use unused EC2 capacity at significantly reduced prices.
+- Spot prices are determined by AWS based on supply and demand.
+- AWS can interrupt Spot Instances when capacity is required.
+- Suitable for fault-tolerant workloads such as batch processing and CI/CD jobs.
+
+## 3. Reserved Instances (RI)
+
+- Provides discounted pricing in exchange for a long-term commitment.
+- Available for **1-year or 3-year terms**.
+- Three payment options:
+  1. No Upfront
+  2. Partial Upfront
+  3. All Upfront
+- Suitable for applications with predictable and consistent workloads.
+
+**Note:** Reserved Instances provide a billing discount. They do not automatically launch or reserve a running EC2 instance.
+
+## 4. Savings Plans
+
+- Provides discounted compute pricing in exchange for a commitment to a consistent hourly spend.
+- Available for 1-year or 3-year terms.
+- More flexible than Reserved Instances in certain usage scenarios.
+
+## EC2 Pricing Comparison
+
+| Pricing Model | Commitment | Main Advantage |
+|---|---|---|
+| On-Demand | No commitment | Pay as you go |
+| Spot | No commitment | Lowest-cost spare capacity |
+| Reserved Instances | 1 or 3 years | Discounted pricing |
+| Savings Plans | 1 or 3 years | Flexible compute discounts |
+
 # Instance Types
 Instance types are the hardware profiles of your virtual server. AWS offers different instance types optimized for specific workloads, grouped into families:
 
