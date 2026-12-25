@@ -60,6 +60,29 @@ Amazon EC2 provides different pricing options based on workload requirements, fl
 - Available for 1-year or 3-year terms.
 - More flexible than Reserved Instances in certain usage scenarios.
 
+# Dedicated Instances in AWS EC2
+
+- Dedicated Instances run on hardware dedicated to a single AWS customer.
+- Provide hardware-level isolation from instances belonging to other AWS customers.
+- Suitable for workloads requiring strict isolation due to corporate policies or regulatory requirements.
+- AWS manages the underlying hardware.
+
+## Key Points
+
+- **Hardware:** Single-tenant hardware.
+- **Isolation:** Isolated from other AWS customers at the hardware level.
+- **Use Case:** Compliance, security, and regulatory requirements.
+- **Pricing:** Additional charges apply compared to shared tenancy.
+
+## EC2 Pricing Comparison
+
+| Pricing Model | Commitment | Main Advantage |
+|---|---|---|
+| On-Demand | No commitment | Pay as you go |
+| Spot | No commitment | Lowest-cost spare capacity |
+| Reserved Instances | 1 or 3 years | Discounted pricing |
+| Savings Plans | 1 or 3 years | Flexible compute discounts |
+
 # Important EC2 Components
 
 ## 1. Amazon Machine Image (AMI)
@@ -104,18 +127,8 @@ Amazon EC2 provides different pricing options based on workload requirements, fl
 - The private key is commonly used to connect to Linux instances through SSH.
 - Never share your private key.
 
-**Example:**
-```bash
-ssh -i my-key.pem ubuntu@<EC2-Public-IP>
 
-## EC2 Pricing Comparison
 
-| Pricing Model | Commitment | Main Advantage |
-|---|---|---|
-| On-Demand | No commitment | Pay as you go |
-| Spot | No commitment | Lowest-cost spare capacity |
-| Reserved Instances | 1 or 3 years | Discounted pricing |
-| Savings Plans | 1 or 3 years | Flexible compute discounts |
 
 # Instance Types
 Instance types are the hardware profiles of your virtual server. AWS offers different instance types optimized for specific workloads, grouped into families:
