@@ -60,6 +60,54 @@ Amazon EC2 provides different pricing options based on workload requirements, fl
 - Available for 1-year or 3-year terms.
 - More flexible than Reserved Instances in certain usage scenarios.
 
+# Important EC2 Components
+
+## 1. Amazon Machine Image (AMI)
+
+- AMI is a template used to launch EC2 instances.
+- Contains an operating system, software, and required configurations.
+- AWS provides AMIs, and users can also create custom AMIs.
+- Helps create multiple EC2 instances with the same configuration.
+
+**Example:** Ubuntu AMI, Amazon Linux AMI, Windows Server AMI.
+
+## 2. Elastic Block Store (EBS)
+
+- EBS provides persistent, block-level storage for EC2 instances.
+- Acts as a virtual hard disk for storing data.
+- Data persists independently of the EC2 instance lifecycle.
+- EBS volumes can be detached and attached to other compatible EC2 instances.
+- Commonly used for operating systems, applications, and databases.
+
+**Example:** Root volume, application data volume.
+
+## 3. Security Groups
+
+- Security Groups act as virtual firewalls for EC2 instances.
+- Control inbound and outbound network traffic.
+- Rules specify protocols, ports, and allowed source/destination IP addresses or security groups.
+- Security Groups are **stateful**.
+- Support allow rules only; there are no explicit deny rules.
+
+**Common Ports:**
+- SSH: 22
+- HTTP: 80
+- HTTPS: 443
+- RDP: 3389
+
+## 4. Key Pairs
+
+- Key Pairs are used to securely authenticate connections to EC2 instances.
+- Consist of a public key and a private key.
+- AWS stores the public key on the instance.
+- The user securely stores the private key (`.pem`).
+- The private key is commonly used to connect to Linux instances through SSH.
+- Never share your private key.
+
+**Example:**
+```bash
+ssh -i my-key.pem ubuntu@<EC2-Public-IP>
+
 ## EC2 Pricing Comparison
 
 | Pricing Model | Commitment | Main Advantage |
