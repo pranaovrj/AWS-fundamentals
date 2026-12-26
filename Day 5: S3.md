@@ -126,3 +126,26 @@ Amazon S3 provides different storage classes to optimize storage costs based on 
 - Supports **Allow and Deny** permissions.
 - Can grant or restrict access to specific AWS users, accounts, or services.
 - Used to manage access at the bucket level.
+
+## Amazon S3 Use Cases
+
+### 1. Static Website Hosting
+- Hosts static websites containing HTML, CSS, JavaScript, and images.
+- Supports website hosting using an S3 bucket.
+- Can be integrated with Amazon CloudFront for content delivery.
+
+### 2. Backup & Recovery
+- Stores backups of important files and application data.
+- **Versioning** helps recover accidentally deleted or overwritten objects.
+- **Cross-Region Replication (CRR)** replicates objects across different AWS Regions.
+- Supports disaster recovery.
+
+### 3. Low-Cost Data Archiving
+- Stores rarely accessed data at a lower cost using Glacier storage classes.
+- Suitable for long-term data retention and compliance requirements.
+- Helps reduce storage costs.
+
+### 4. Security & Compliance
+- Protects data using encryption and access control.
+- Supports IAM policies, bucket policies, and ACLs.
+- Provides security and compliance features to meet regulatory requirements.
