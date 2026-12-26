@@ -54,3 +54,42 @@ Amazon S3 provides different storage classes to optimize storage costs based on 
 5. **S3 Glacier Instant Retrieval:** For rarely accessed data requiring millisecond retrieval.
 6. **S3 Glacier Flexible Retrieval:** For archive data with retrieval times ranging from minutes to hours.
 7. **S3 Glacier Deep Archive:** For long-term archival data with retrieval times typically within 12–48 hours.
+
+## Amazon S3 Storage Classes
+
+### 1. Amazon S3 Standard
+- Default storage class for **frequently accessed data**.
+- Provides high availability, durability, and low-latency access.
+- Used for websites, cloud applications, mobile apps, and big data analytics.
+- Generally has a higher storage cost than infrequent-access and archive classes.
+
+### 2. Amazon S3 Standard-IA (Infrequent Access)
+- Designed for **infrequently accessed data** that requires quick retrieval.
+- Lower storage cost than S3 Standard but includes retrieval charges.
+- Used for backups, long-term storage, and disaster recovery.
+
+### 3. Amazon S3 Intelligent-Tiering
+- Automatically moves data between access tiers based on usage patterns.
+- Optimizes storage costs without affecting retrieval performance.
+- Suitable when data access patterns are unpredictable.
+- Automatically moves objects between frequent and infrequent access tiers.
+
+### 4. Amazon S3 One Zone-IA
+- Designed for **infrequently accessed, non-critical data**.
+- Stores data in a single Availability Zone instead of multiple AZs.
+- Offers lower storage costs than Standard-IA.
+- Used for secondary backups and easily reproducible data.
+
+### 5. Amazon S3 Glacier
+- Designed for **long-term storage and archival** of rarely accessed data.
+- Provides low-cost storage with different retrieval options:
+  - **Glacier Instant Retrieval:** Millisecond retrieval.
+  - **Glacier Flexible Retrieval:** Retrieval from minutes to hours.
+- Suitable for archives and backup data.
+
+### 6. Amazon S3 Glacier Deep Archive
+- Lowest-cost S3 storage class.
+- Designed for long-term archival and rarely accessed data.
+- Suitable for regulatory compliance and data retention.
+- Has a minimum storage duration of **180 days**.
+- Typical retrieval time is within 12–48 hours.
