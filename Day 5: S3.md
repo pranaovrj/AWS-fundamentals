@@ -23,3 +23,10 @@
 - **Security:** Provides encryption, IAM policies, bucket policies, and access controls.
 - **Flexibility:** Supports backups, archiving, static website hosting, data lakes, and disaster recovery.
 - **Easy Data Transfer:** Simplifies uploading, downloading, and managing data.
+
+## Amazon S3 Components
+
+Amazon S3 has two main components:
+
+1. **Bucket** 
+2. **Object**
