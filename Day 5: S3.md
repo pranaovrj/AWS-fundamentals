@@ -30,3 +30,15 @@ Amazon S3 has two main components:
 
 1. **Bucket** 
 2. **Object**
+
+## Amazon S3 Bucket
+
+- A **bucket** is the top-level container used to store objects in Amazon S3.
+- It is a **logical container** for storing data.
+- Buckets cannot be nested inside other buckets.
+- Users can choose an AWS Region when creating a bucket. The bucket's Region cannot be changed later.
+- **Bucket names must be globally unique** across AWS accounts within an AWS partition.
+- Bucket names must contain **3–63 characters**, use lowercase letters, numbers, hyphens, and periods (subject to naming rules).
+- Bucket names can start with a number.
+- Access can be controlled using **IAM policies, bucket policies, and access settings**.
+- A bucket can be deleted only when it is **empty**.
