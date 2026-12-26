@@ -42,3 +42,15 @@ Amazon S3 has two main components:
 - Bucket names can start with a number.
 - Access can be controlled using **IAM policies, bucket policies, and access settings**.
 - A bucket can be deleted only when it is **empty**.
+
+## Types of Amazon S3 Storage Classes
+
+Amazon S3 provides different storage classes to optimize storage costs based on data access frequency and retrieval requirements.
+
+1. **S3 Standard:** For frequently accessed data.
+2. **S3 Intelligent-Tiering:** Automatically moves data between access tiers based on usage.
+3. **S3 Standard-IA:** For infrequently accessed data that requires quick retrieval.
+4. **S3 One Zone-IA:** For infrequently accessed, non-critical data stored in a single Availability Zone.
+5. **S3 Glacier Instant Retrieval:** For rarely accessed data requiring millisecond retrieval.
+6. **S3 Glacier Flexible Retrieval:** For archive data with retrieval times ranging from minutes to hours.
+7. **S3 Glacier Deep Archive:** For long-term archival data with retrieval times typically within 12–48 hours.
